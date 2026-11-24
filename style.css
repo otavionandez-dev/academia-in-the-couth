@@ -1,0 +1,282 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    min-width: 320px;
+    color: #23392f;
+    background: #f7f3e8;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background: #173c30;
+}
+
+.navbar-brand,
+.navbar-brand:hover {
+    color: #f7f3e8;
+}
+
+.navbar-brand span {
+    color: #d7c6a2;
+}
+
+.navbar .nav-link {
+    color: #eee8d8;
+}
+
+.navbar .nav-link:hover {
+    color: #d7c6a2;
+}
+
+.btn-lima {
+    border-color: #d7c6a2;
+    background: #d7c6a2;
+    color: #173c30;
+    font-weight: 700;
+}
+
+.btn-lima:hover {
+    border-color: #c4ae80;
+    background: #c4ae80;
+    color: #173c30;
+}
+
+.hero {
+    padding: 140px 0 75px;
+    background: #eee7d6;
+}
+
+.eyebrow {
+    color: #54745d;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.hero h1 {
+    max-width: 700px;
+    color: #173c30;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    font-weight: 700;
+}
+
+.hero h1 span {
+    color: #54745d;
+}
+
+.logo{
+    border-radius: 100px;
+    margin: 10px;
+    padding: 0;
+    width: 50px;
+    height: 50px;
+}
+
+.logo2{
+    border-radius: 15px;
+    margin: 10px;
+    padding: 0;
+    width: 250px;
+    height: 250px;
+}
+
+.hero-text,
+.hero-note {
+    max-width: 600px;
+    color: #526258;
+    line-height: 1.7;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+}
+
+.hero-note {
+    margin-top: 18px;
+    font-size: .9rem;
+}
+
+.section-padding {
+    padding: 60px 0;
+    align-items: center;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading h2,
+.about-section h2,
+.contact-section h2 {
+    color: #173c30;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 700;
+}
+
+.section-heading > p:last-child {
+    color: #657168;
+}
+
+.course-card {
+    border: 1px solid #e1dac9;
+    background: #fffdf8;
+    transition: transform .2s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+}
+
+.course-card .card-body {
+    padding: 22px;
+    align-items: center;
+}
+
+.course-category {
+    color: #54745d;
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+}
+
+.course-card .card-title,
+.course-footer strong {
+    color: #173c30;
+    align-items: center;
+}
+
+.course-card .card-text {
+    color: #657168;
+    align-items: center;
+}
+
+.course-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 14px;
+    border-top: 1px solid #e8e2d4;
+}
+
+.course-footer .btn-outline-success {
+    border-color: #54745d;
+    color: #31563e;
+}
+
+.course-footer .btn-outline-success:hover {
+    background: #173c30;
+    color: #f7f3e8;
+}
+
+.about-section {
+    background: #e9e1cf;
+}
+
+.about-section p:not(.eyebrow) {
+    color: #526258;
+    line-height: 1.7;
+}
+
+.about-section .text-success {
+    color: #31563e !important;
+}
+
+.narrow-container {
+    max-width: 850px;
+}
+
+.accordion-item,
+.accordion-button {
+    background: #fffdf8;
+}
+
+.accordion-item {
+    border-color: #e1dac9;
+}
+
+.accordion-button {
+    color: #173c30;
+    font-weight: 700;
+}
+
+.accordion-button:not(.collapsed) {
+    background: #e9e1cf;
+    color: #173c30;
+}
+
+.accordion-body {
+    color: #526258;
+}
+
+.contact-section {
+    background: #173c30;
+    color: #f7f3e8;
+}
+
+.contact-section h2 {
+    color: #f7f3e8;
+}
+
+.contact-section .eyebrow {
+    color: #d7c6a2;
+}
+
+.contact-section .col-lg-5 > p:not(.eyebrow) {
+    color: #e1e6df;
+}
+
+.contact-form {
+    padding: 24px;
+    border-radius: 8px;
+    background: #f7f3e8;
+    color: #23392f;
+}
+
+.contact-form .form-control:focus,
+.contact-form .form-select:focus {
+    border-color: #54745d;
+    box-shadow: 0 0 0 .2rem rgba(84, 116, 93, .2);
+}
+
+.site-footer {
+    padding: 20px 0;
+    background: #102b22;
+    color: #e1e6df;
+    font-size: .9rem;
+}
+
+.site-footer .navbar-brand {
+    margin: 0;
+}
+
+.footer-link {
+    color: #d7c6a2;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 12px 0;
+    }
+
+    .navbar-nav .btn {
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero {
+        padding: 120px 0 55px;
+    }
+
+    .section-padding {
+        padding: 48px 0;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+}

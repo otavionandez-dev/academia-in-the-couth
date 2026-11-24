@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="GYM on the couth: cursos de atividade física para treinar em casa, no seu ritmo.">
+    <title>GYM on the couth</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Navegação principal">
+            <div class="container">
+                <img class="logo" src="../img/Academy (1).png" alt="">
+                <a class="navbar-brand fw-bold" href="#inicio">GYM <span>on the couth</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pages/cursos.html">Cursos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre nós</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <p class="eyebrow">SEU ESPAÇO, SEU RITMO.</p>
+                        <h1>A academia sem nem sair do <span>sofá</span></h1>
+                        <p class="hero-text">Treine no conforto do sofá. Cursos online para se
+                            movimentar em casa, sem complicação e no seu ritmo.</p>
+                        <a class="btn btn-lima" href="pages/cursos.html">Ver cursos</a>
+                        <p class="hero-note">✔️ Aulas online &nbsp; ✔️ Para todos os níveis</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" id="cursos">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <p class="eyebrow">ESCOLHA SEU PRÓXIMO PASSO</p>
+                    <h2>Cursos para se mexer do seu jeito</h2>
+                    <p>Encontre uma atividade que combina com você e comece quando quiser.</p>
+                </div>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <a class="card course-card h-100 text-decoration-none" href="pages/cursos.html">
+                            <div class="card-body">
+                                <h3 class="card-title">Cursos</h3>
+                                <p class="card-text">Acesse a página de cursos da GYM on the couth.</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-md-6">
+                        <a class="card course-card h-100 text-decoration-none" href="pages/cursos.caros.html">
+                            <div class="card-body">
+                                <h3 class="card-title2">Cursos caros</h3>
+                                <p class="card-text">Acesse a página de cursos caros.</p>
+                            </div>
+                        </a>
+                    </div>
+                    </div>
+                    <div class="col-md-6">
+                        <a class="card course-card h-100 text-decoration-none" href="pages/cursos.mais.caros.html">
+                            <div class="card-body">
+                                <h3 class="card-title3">Cursos mais caros</h3>
+                                <p class="card-text">Acesse a página de cursos mais caros.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section section-padding" id="sobre">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="eyebrow">SOBRE A GYM ON THE COUTH</p>
+                        <h2>Movimento possível, vida mais leve.</h2>
+                        <p>A GYM on the couth oferece cursos online para você se exercitar em casa, no seu tempo e no
+                            seu nível. Aulas simples e práticas para começar a se movimentar sem complicação.</p>
+                        <a href="#contato" class="text-success fw-bold">Fale com a nossa equipe</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section section-padding" id="contato">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <p class="eyebrow">VAMOS CONVERSAR</p>
+                        <h2>Tem alguma dúvida?</h2>
+                        <p>Preencha o formulário para falar com a equipe GYM on the couth. Conte qual curso chamou sua
+                            atenção.</p>
+                        <p class="contact-detail"><strong>E-mail</strong><br>contact@gymonthecouth.com</p>
+                        <img class="logo2" src="../img/Academy (1).png" alt="">
+                    </div>
+                    <div class="col-lg-7">
+                        <form class="contact-form" action="mailto:contato@gymonthecouth.com" method="post"
+                            enctype="text/plain">
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label" for="nome">Nome</label><input
+                                        class="form-control" type="text" id="nome" name="nome" autocomplete="name"
+                                        required></div>
+                                <div class="col-md-6"><label class="form-label" for="email">E-mail</label><input
+                                        class="form-control" type="email" id="email" name="email" autocomplete="email"
+                                        required></div>
+                                <div class="col-12"><label class="form-label" for="curso">Curso de
+                                        interesse</label><select class="form-select" id="curso" name="curso">
+                                        <option value="">Selecione um curso</option>
+                                        <option>Catálogo de cursos</option>
+                                        <option>Cursos mais caros</option>
+                                    </select></div>
+                                <div class="col-12"><label class="form-label" for="mensagem">Mensagem</label><textarea
+                                        class="form-control" id="mensagem" name="mensagem" rows="4" required></textarea>
+                                </div>
+                                <div class="col-12"><button class="btn btn-lima" type="submit">Enviar mensagem</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <a class="navbar-brand fw-bold" href="#inicio">GYM <span>on the couth</span></a>
+            <p class="mb-0">© 2026 GYM on the couth &copy;</p>
+            <a href="#inicio" class="footer-link">Voltar ao início </a>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
