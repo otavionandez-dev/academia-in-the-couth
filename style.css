@@ -1,3 +1,9 @@
+@font-face {
+    font-family: fonte;
+    src: url(../the_jacatra/THE_JACATRA.otf);
+
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 70px;
@@ -12,6 +18,9 @@ body {
 
 .navbar {
     background: #173c30;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
 }
 
 .navbar-brand,
@@ -38,11 +47,7 @@ body {
     font-weight: 700;
 }
 
-.btn-lima:hover {
-    border-color: #c4ae80;
-    background: #c4ae80;
-    color: #173c30;
-}
+
 
 .hero {
     padding: 140px 0 75px;
@@ -61,6 +66,7 @@ body {
     color: #173c30;
     font-size: clamp(2.4rem, 6vw, 4rem);
     font-weight: 700;
+    font-family: fonte;
 }
 
 .hero h1 span {
@@ -83,6 +89,13 @@ body {
     height: 250px;
 }
 
+.cursos-img{
+    margin-bottom: 30px;
+    height: 500px;
+    width: 770px;
+    border-radius: 15px;
+}
+
 .hero-text,
 .hero-note {
     max-width: 600px;
@@ -96,7 +109,7 @@ body {
 
 .hero-note {
     margin-top: 18px;
-    font-size: .9rem;
+    font-size: 0.9rem;
 }
 
 .section-padding {
@@ -114,10 +127,7 @@ body {
     color: #173c30;
     font-size: clamp(1.8rem, 4vw, 2.5rem);
     font-weight: 700;
-}
-
-.section-heading > p:last-child {
-    color: #657168;
+    font-family: fonte;
 }
 
 .course-card {
@@ -128,11 +138,13 @@ body {
 
 .course-card:hover {
     transform: translateY(-4px);
+    
 }
 
 .course-card .card-body {
     padding: 22px;
     align-items: center;
+    
 }
 
 .course-category {
@@ -142,15 +154,20 @@ body {
     letter-spacing: .1em;
 }
 
-.course-card .card-title,
+.course-card,
 .course-footer strong {
     color: #173c30;
     align-items: center;
 }
 
+.texto-card{
+    font-family: fonte;   
+}
+
 .course-card .card-text {
     color: #657168;
-    align-items: center;
+    margin: 20px;
+
 }
 
 .course-footer {
@@ -203,11 +220,6 @@ body {
     font-weight: 700;
 }
 
-.accordion-button:not(.collapsed) {
-    background: #e9e1cf;
-    color: #173c30;
-}
-
 .accordion-body {
     color: #526258;
 }
@@ -225,21 +237,11 @@ body {
     color: #d7c6a2;
 }
 
-.contact-section .col-lg-5 > p:not(.eyebrow) {
-    color: #e1e6df;
-}
-
 .contact-form {
     padding: 24px;
     border-radius: 8px;
     background: #f7f3e8;
     color: #23392f;
-}
-
-.contact-form .form-control:focus,
-.contact-form .form-select:focus {
-    border-color: #54745d;
-    box-shadow: 0 0 0 .2rem rgba(84, 116, 93, .2);
 }
 
 .site-footer {
@@ -255,28 +257,4 @@ body {
 
 .footer-link {
     color: #d7c6a2;
-}
-
-@media (max-width: 991.98px) {
-    .navbar-collapse {
-        padding: 12px 0;
-    }
-
-    .navbar-nav .btn {
-        margin-top: 8px;
-    }
-}
-
-@media (max-width: 575.98px) {
-    .hero {
-        padding: 120px 0 55px;
-    }
-
-    .section-padding {
-        padding: 48px 0;
-    }
-
-    .contact-form {
-        padding: 18px;
-    }
 }
