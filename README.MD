@@ -1,0 +1,1 @@
+Nesta atividade realizei um site sobre vendas de temas diversos e engraçados, utilizando todas as outras atividades que já realizamos para ajudar, com isso estou satisfeito com meu site e pretendo cada vez mais melhorar nesta área e fazer sites melhores.
